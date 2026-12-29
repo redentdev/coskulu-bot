@@ -10,7 +10,7 @@ process.env.FFMPEG_PATH = ffmpegPath;
 const client = new Client({ intents: [GatewayIntentBits.Guilds, GatewayIntentBits.GuildMembers, GatewayIntentBits.GuildMessages, GatewayIntentBits.MessageContent, GatewayIntentBits.GuildVoiceStates] });
 
 client.setMaxListeners(0);
-const prefix = 'g.';
+const prefix = 'c.';
 
 const slashCommands = new Map();
 const prefixCommands = new Map();
