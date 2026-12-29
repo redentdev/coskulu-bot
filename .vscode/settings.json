@@ -1,5 +1,0 @@
-{
-  "code-runner.executorMap": {
-    "javascript": "cd $workspaceRoot && node index.js"
-  }
-}
