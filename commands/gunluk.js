@@ -25,6 +25,6 @@ module.exports = {
         ekonomi[interaction.user.id].para += gunlukPara;
         ekonomiYaz(ekonomi);
         await interaction.deferReply();
-        await interaction.editReply(':white_check_mark:');
+        await interaction.editReply(':white_check_mark: **1000** aldın.');
     }
 };
